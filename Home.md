@@ -1,9 +1,12 @@
 <h2 align="left">Welcome to the NETGURU1966 WIKI!</h2>
 
-[![MasterHead](https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?alt=media&token=91c0c7b2-93c3-4029-b011-1a8703c5730d)](https://rishavchanda.io)
+<img align="center" alt="Coding" width="1200" src="https://images.squarespace-cdn.com/content/v1/591641675016e1ac9984f2db/1606319221914-10Q6B7ZBQMS0K299JSS7/image-asset.gif">
+
 <h1 align="center">Hi 👋, I'm Vanay Henry, MBA</h1>
 <h3 align="center">A passionate Cybersecurity ML Student from Chicago</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
+
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/Fa69v6AU6oN4i0DZZc/giphy.gif">
 
 <h2 align="left">City Colleges of Chicago is proud to announce the expansion of a robust partnership with Amazon Web Services (AWS) to launch a cutting-edge Machine Learning Program. This collaboration is a significant milestone in the system’s commitment to providing students with the skills and knowledge they need to thrive in the digital age.</h2>
 

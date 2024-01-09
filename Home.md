@@ -6,7 +6,7 @@
 <h3 align="center">A passionate Cybersecurity ML Student from Chicago</h3>
 
 
-<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/Fa69v6AU6oN4i0DZZc/giphy.gif">
+<img align="right" alt="Coding" width="300" src="https://content.presentermedia.com/files/animsp/00016000/16208/chef_cooking_with_pan_lg_wm.gif">
 
 <h2 align="left">City Colleges of Chicago is proud to announce the expansion of a robust partnership with Amazon Web Services (AWS) to launch a cutting-edge Machine Learning Program. This collaboration is a significant milestone in the system’s commitment to providing students with the skills and knowledge they need to thrive in the digital age.</h2>
 
